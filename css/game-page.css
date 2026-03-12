@@ -1,0 +1,436 @@
+/* 游戏详情页样式 */
+
+.game-page .game-hero {
+    position: relative;
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-medium) 100%);
+    padding: 100px 20px;
+    overflow: hidden;
+}
+
+.game-page .game-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(ellipse at 50% 100%, rgba(0, 255, 170, 0.15) 0%, transparent 60%),
+        radial-gradient(ellipse at 0% 50%, rgba(0, 204, 255, 0.1) 0%, transparent 40%);
+}
+
+.game-page .hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.game-page .game-hero h1 {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    font-weight: 900;
+    color: var(--primary);
+    text-shadow: 0 0 50px rgba(0, 255, 170, 0.5);
+    margin-bottom: 10px;
+}
+
+.game-page .game-hero .subtitle {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    color: var(--text);
+    font-weight: 300;
+    letter-spacing: 0.2em;
+}
+
+.game-page .game-hero .year {
+    font-size: 1.5rem;
+    color: var(--secondary);
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+/* 游戏介绍 */
+.game-intro {
+    background: var(--bg-medium);
+    padding: 60px 0;
+}
+
+.intro-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.score-badge {
+    background: linear-gradient(135deg, rgba(0, 255, 170, 0.2), rgba(0, 204, 255, 0.2));
+    padding: 20px 30px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid var(--primary);
+}
+
+.score-badge .score {
+    display: block;
+    color: var(--text-dim);
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.score-badge .score-value {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.game-meta {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.game-meta p {
+    color: var(--text-dim);
+}
+
+.game-meta strong {
+    color: var(--text);
+}
+
+.lead-text {
+    font-size: 1.3rem;
+    line-height: 2;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    color: #ccc;
+}
+
+/* 剧情 */
+.story-plot {
+    background: var(--bg-dark);
+    padding: 80px 0;
+}
+
+.plot-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.plot-content p {
+    font-size: 1.15rem;
+    line-height: 2;
+    margin-bottom: 25px;
+    color: #ccc;
+    text-align: justify;
+}
+
+.plot-content blockquote {
+    margin: 40px 0;
+    padding: 25px 30px;
+    background: var(--bg-card);
+    border-left: 4px solid var(--secondary);
+    border-radius: 0 15px 15px 0;
+}
+
+.plot-content blockquote p {
+    font-style: italic;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.plot-content blockquote cite {
+    color: var(--text-dim);
+    font-size: 0.9rem;
+}
+
+/* 游戏特色 */
+.gameplay {
+    background: var(--bg-medium);
+    padding: 80px 0;
+}
+
+.gameplay-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.gameplay-card {
+    background: var(--bg-card);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    transition: all 0.3s;
+}
+
+.gameplay-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-5px);
+}
+
+.gameplay-card i {
+    font-size: 2rem;
+    color: var(--secondary);
+    margin-bottom: 15px;
+}
+
+.gameplay-card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+}
+
+.gameplay-card p {
+    color: #bbb;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* 场景 */
+.locations {
+    background: var(--bg-dark);
+    padding: 80px 0;
+}
+
+.locations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.location-card {
+    background: var(--bg-card);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+}
+
+.location-card h3 {
+    color: var(--secondary);
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.location-card p {
+    color: #bbb;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* 评价 */
+.reception {
+    background: var(--bg-medium);
+    padding: 80px 0;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.review-card {
+    background: var(--bg-card);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+}
+
+.review-score {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.review-card p {
+    color: #bbb;
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.review-card cite {
+    color: var(--text-dim);
+    font-size: 0.9rem;
+}
+
+.awards {
+    background: var(--bg-card);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+}
+
+.awards h3 {
+    color: var(--secondary);
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+}
+
+.awards ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.awards li {
+    color: var(--text-dim);
+    padding-left: 25px;
+    position: relative;
+}
+
+.awards li::before {
+    content: '★';
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+}
+
+/* 开发 */
+.development {
+    background: var(--bg-dark);
+    padding: 80px 0;
+}
+
+.dev-content {
+    display: grid;
+    grid-template-columns: 1fr 200px;
+    gap: 50px;
+    align-items: start;
+}
+
+.dev-info h3 {
+    color: var(--secondary);
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+}
+
+.dev-info p {
+    color: #bbb;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.dev-timeline {
+    background: var(--bg-card);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+}
+
+.dev-event {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.dev-event:last-child {
+    border-bottom: none;
+}
+
+.dev-event .year {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--secondary);
+    margin-bottom: 5px;
+}
+
+.dev-event .event {
+    color: var(--text-dim);
+    font-size: 0.95rem;
+}
+
+/* 遗产 */
+.legacy {
+    background: var(--bg-medium);
+    padding: 80px 0;
+}
+
+.legacy-intro {
+    font-size: 1.2rem;
+    text-align: center;
+    color: #ccc;
+    margin-bottom: 50px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.legacy-points {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.point {
+    background: var(--bg-card);
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+}
+
+.point i {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.point h3 {
+    color: var(--secondary);
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.point p {
+    color: #bbb;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+    .intro-header {
+        flex-direction: column;
+    }
+    
+    .dev-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .game-meta {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 页面特定颜色 */
+.game-page.deus-ex-2000 .game-hero::before {
+    background: 
+        radial-gradient(ellipse at 50% 100%, rgba(0, 255, 170, 0.2) 0%, transparent 60%);
+}
+
+.game-page.invisible-war .game-hero::before {
+    background: 
+        radial-gradient(ellipse at 50% 100%, rgba(255, 150, 50, 0.2) 0%, transparent 60%);
+}
+
+.game-page.human-revolution .game-hero::before {
+    background: 
+        radial-gradient(ellipse at 50% 100%, rgba(0, 204, 255, 0.2) 0%, transparent 60%);
+}
+
+.game-page.mankind-divided .game-hero::before {
+    background: 
+        radial-gradient(ellipse at 50% 100%, rgba(255, 100, 100, 0.2) 0%, transparent 60%);
+}
